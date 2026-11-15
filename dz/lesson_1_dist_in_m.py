@@ -5,4 +5,4 @@ dist_in_sm = int(input("Введите расстояние в сантимет�
 
 dist_in_m = dist_in_sm // 100
 
-print(f"В {dist_in_sm} сантиметрах полных метров = {dist_in_m}")
+print(f"В {dist_in_sm} сантиметрах полных метров = {dist_in_m}")#fjhgjrv
