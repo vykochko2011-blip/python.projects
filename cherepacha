@@ -1,0 +1,31 @@
+import turtle
+
+turtle.hideturtle()
+turtle.speed(5)
+
+turtle.colormode(255)
+r = 83
+g = 67
+b = 170
+turtle.pencolor(r, g, b)
+
+turtle.pensize(5)
+
+# Рисуем окружность
+turtle.penup()
+turtle.goto(0, -60)
+turtle.pendown()
+
+turtle.circle(60)
+
+# Рисуем 12 лучей
+for i in range(12):
+    turtle.penup()
+    turtle.goto(0, 0)
+    turtle.setheading(i * 30)
+    turtle.forward(60)
+
+    turtle.pendown()
+    turtle.forward(40)
+
+turtle.done()
